@@ -129,5 +129,10 @@ app.use((err, req, res, next)=>{
 app.listen(8080, ()=>{
     console.log("server is listening to port 8080");
 });
+// const PORT = process.env.PORT || 8080;
+
+// app.listen(PORT, ()=>{
+//     console.log("server is listening on port", PORT);
+// });
 
 //note:cookie me 21 days tk (log in) information save rehti h  browser me esliye hmko baar baar login nhi krna pdta allow krta facebook 21 days tk ese hi github ki alag timeperiod rehta or alag alag website ka alag time period rehta jb tk cookie hmare browser me rehti h tb tk on ho jaati website phir automatic jb timeperiod ke baad khtam hoti to nhi chlti website,ese cookie ki koi expirey date nhi hoti but jese 21 days ke liye set krna to kr skte hm ki eske baad cookie expire ho jaayegi
