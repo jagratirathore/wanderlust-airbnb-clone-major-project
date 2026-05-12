@@ -1,0 +1,21 @@
+<% if(success && success.length){ %> <!--success.length: array hota h to esko 0 krna pdta tb empty create nhi hoa alert,success ki length > then 0 hona chaiye-->
+  <div class="alert alert-success alert-dismissible fade show col-6 offset-3" role="alert">
+    <%= success[0] %>
+    <button type="button" 
+    class="btn-close"
+    data-bs-dismiss="alert" 
+    aria-label="Close"
+    ></button>
+</div>
+<% } %>
+
+<% if(error && error.length){ %> <!--success.length: array hota h to esko 0 krna pdta tb empty create nhi hoa alert,error ki length > then 0 hona chaiye-->
+  <div class="alert alert-danger alert-dismissible fade show col-6 offset-3" role="alert">
+    <%= error[0] %>
+    <button type="button" 
+    class="btn-close"
+    data-bs-dismiss="alert" 
+    aria-label="Close"
+    ></button>
+</div>
+<% } %>
